@@ -1,5 +1,7 @@
 # Agent instructions: handoff-loss-study (product repo)
 
+Coordination, SoftwareFactory admission, autosave and continuation live in the outer shell. Read `../START.md` and `../CURRENT-WORK.md` before changing product behavior. The rules below stay in force.
+
 This repository is the product only. Agent-only material (plans, transcripts, registries, scratch,
 receipts) lives outside it and must never be committed here.
 

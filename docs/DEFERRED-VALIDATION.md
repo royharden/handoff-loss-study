@@ -1,5 +1,7 @@
 # Deferred validation
 
+> **2026-11-13 SoftwareFactory conversion.** The bound conversion contract authorizes the keyless synthetic `hls run --tranche T0 --provider mock --execute` journey, a separate `hls verify` process, and the existing store/verify unit tests. It does not reopen Docker, image build or pull, live model calls, held-out authoring, publication, or spend. Those rows below stay deferred. The 2026-10-28 stand-down remains the record of that stop; it does not erase this later keyless grant.
+
 > **Current owner stand-down:** No Docker or installs now. The earlier Round 2 exception is
 > historical authorization for checks already completed, not permission to resume them. Integration
 > reruns finished successfully. Stop after this documentation checkpoint; Roy will relaunch when RAM
