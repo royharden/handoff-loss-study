@@ -1,7 +1,7 @@
 # handoff-loss-study
 
 > **Status: construction complete; partial local validation passed under the Round 2 Dirty Mode exception.**
-> Dependencies installed with scripts disabled; typecheck, lint, 21 unit-test files / 219 tests and viewer build passed.
+> Dependencies installed with scripts disabled; typecheck, lint, 22 unit-test files / 220 tests (re-run 2026-11-28, including a new-process journal read-back) and viewer build passed.
 > Dev tasks pass local admission checks; Docker isolation and study custody/rights gates remain pending. Results: **NOT YET MEASURED**.
 > No live model call; **$0 spent** against the **$40 total testing ceiling**. No key or live access supplied.
 
@@ -56,7 +56,7 @@ reviews remain in [docs/STATIC-REVIEW.md](docs/STATIC-REVIEW.md), attributed to 
 |---|---|
 | Dependency install | Scripts-disabled install and clean offline `npm ci --ignore-scripts` passed; lockfile committed |
 | Strict types / lint | `npm run typecheck` and `npm run lint` passed |
-| Unit suite | 21 files / 219 tests passed; no live provider calls |
+| Unit suite | 22 files / 220 tests passed on 2026-11-28; no live provider calls |
 | Static viewer build | `npm run build:viewer` passed; browser rendering remains unchecked |
 | Authored task execution / synthetic CLI integration | Six dev matrices, twelve alternates, eighteen public smoke variants, positive/bad fixtures and eight-run SYNTHETIC store/verify/report passed; study gates pending |
 | Docker / independent custody / live tranches | Pending; required images unavailable locally, no image pulls or live calls |
