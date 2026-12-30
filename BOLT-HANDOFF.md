@@ -2,16 +2,16 @@
 
 ## Target and readiness
 
-- Repository / branch / prepared revision: local Git only (no remote), branch `master`; no revision prepared for import.
+- Repository / branch / prepared revision: public source repository; no revision prepared for a new import.
 - App root: repository root.
 - Database: **none** (Not required). Results are committed gzipped hash-chained JSONL plus `results.json` / `results.md`.
 - Target: Not required.
 - Existing baseline / applied migrations: Not required (no database).
 - Hosting: optional static hosting of the offline results viewer (`viewer/`, built to `viewer/dist`). The study runner is a **local-only CLI** and is not hostable.
-- Publication: prepare only; repo visibility and any write-up are owner decisions (pending).
+- Publication: source repository is public; any study write-up remains an owner decision.
 - Bolt action: inspect and prepare only.
 - Status: **construction accepted; partial local validation passed under the Round 2 Dirty Mode exception**. Dependencies installed with scripts disabled; strict types, lint, 21 unit-test files / 219 tests and viewer build passed. Six dev matrices,12 alternates,18 public smoke variants and the SYNTHETIC runner/verify/report passed; Docker, study custody/rights and live tranches remain pending. Infrastructure Not required.
-- Owner prerequisites: no secret for the viewer. The local runner still needs genuine access/model decisions, custody/rights evidence and sandbox validation before any measured result. Rights NOT confirmed; local-only use; independence and Roy confirmation PENDING.
+- Owner prerequisites: no secret for the viewer. The local runner still needs genuine access/model decisions, custody/rights evidence and sandbox validation before any measured result. Rights are not confirmed; study independence and the remaining owner decisions are pending.
 
 ## Build and connection
 
@@ -68,7 +68,6 @@ activation authority. Never read credential or .env files to fill them.
 
 The CLI, provider adapter and Docker sandbox remain local. Static viewer hosting cannot run the study,
 prove container isolation or satisfy the independent custody gates. There are no migrations, functions,
-buckets, authentication providers, public environment values or cloud resources to provision. Owner
-publication approval and a remote are absent; this file grants neither. The local dependency install,
+buckets, authentication providers, public environment values or cloud resources to provision. The source repository is public; this file does not authorize a further study publication or deployment. The local dependency install,
 strict types, lint, unit suite and viewer build passed. Local authored task admission checks pass. Browser rendering, container behavior, custody and every measured tranche remain pending in docs/DEFERRED-VALIDATION.md.
 No human independence, rights confirmation or public license adoption follows from the local checks.

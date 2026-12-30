@@ -108,14 +108,14 @@ reset consumed data editions; no provider key belongs in the viewer or Bolt.
 ## Owner decisions pending
 
 Pending: genuine **model pin and live access**, **custody and rights/originality confirmation**, and
-**publication**. Round 2 permits a non-builder delegated stand-in, disclosed as "delegated stand-in,
+**publication of study results**. Round 2 permits a non-builder delegated stand-in, disclosed as "delegated stand-in,
 not human-independent"; no eligible stand-in is appointed here. This INT, its DL seats and their
 children are builder lineage and cannot fill that role. Independence remains **PENDING - Roy**.
-Rights are **NOT confirmed; local-only use; Roy confirmation PENDING**.
+Rights and originality are **not yet confirmed; further rights review remains pending**.
 
 Local installs and validation are now permitted within Round 2; Docker remains limited to existing
 local images on Kaiser-Pro, with RAM above 3 GB and the resource policy observed. Missing images are
-deferred. No remote, push, import, publication or public license adoption is authorized.
+deferred. The source repository is public; further imports, deployments, publication of study results and public license adoption require separate authorization.
 
 The development corpus contains two feature, two refactor and two bugfix tasks. T03–T06 share a small
 projection scaffold, which limits domain variety. Dev `hidden/` directories contain builder-authored
@@ -126,5 +126,5 @@ No held-out content is included and G-A/G-I/G-C have not passed. The local task 
 ## Licence
 
 The existing [LICENSE](LICENSE) file and package metadata are retained as construction artifacts.
-Rights and public license adoption are not confirmed or authorized. Local-only use; Roy confirmation
-PENDING. Builder originality declarations are in [docs/DATA.md](docs/DATA.md).
+Rights and public license adoption are not confirmed; the source repository is public. Further rights review remains
+pending. Builder originality declarations are in [docs/DATA.md](docs/DATA.md).
